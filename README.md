@@ -1,6 +1,6 @@
 # samig-skills
 
-A Claude Code plugin marketplace with 18 skills, each written while doing real client work: websites, admin panels, storefronts and short-form video for businesses in Azerbaijan.
+A Claude Code plugin marketplace with 19 skills, each written while doing real work: websites, admin panels, storefronts, short-form video and phone automation for businesses in Azerbaijan.
 
 [Azərbaycanca](README.az.md)
 
@@ -19,6 +19,7 @@ Then install the plugins you want:
 /plugin install ui-craft-skills@samig-skills
 /plugin install shorts-video-skills@samig-skills
 /plugin install design-workflow-skills@samig-skills
+/plugin install phone-use-skills@samig-skills
 ```
 
 Each plugin's source lives in its own repository (linked below). Issues and pull requests about a specific skill go there. Issues about the catalog itself (a new skill idea, a broken install) go here.
@@ -84,6 +85,14 @@ Six compact skills (25–50 lines each) for the steps after the first mockup. Th
 | `ux-writing-and-rationale` | You are writing interface copy, or explaining a design decision to stakeholders. |
 | `design-handoff-spec` | An approved design needs an implementation spec with states, tokens, accessibility and acceptance criteria. |
 | `design-qa-and-accessibility` | You are checking a build against the design, or running a WCAG 2.2 AA audit. |
+
+### [phone-use-skills](https://github.com/samigiman/phone-use-skills)
+
+Written while answering "computer use exists, so what about phones?" and testing it on a real iPhone.
+
+| Skill | Use it when |
+|---|---|
+| `phone-use` | An agent should operate a phone: Android over ADB (numbered UI tree, tap, type, swipe, non-ASCII text), an iPhone through macOS iPhone Mirroring, or a Claude-powered iOS Shortcut agent that runs inside the iPhone and adds reminders, events, alarms, calls and message drafts. |
 
 ## Contributing
 

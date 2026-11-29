@@ -91,6 +91,23 @@
         "source": "github",
         "repo": "samigiman/design-workflow-skills"
       }
+    },
+    {
+      "name": "phone-use-skills",
+      "description": "Let an agent use a phone: Android over ADB with a numbered UI tree, iPhone through macOS iPhone Mirroring, and a Claude-powered iOS Shortcut agent that runs inside the iPhone.",
+      "category": "automation",
+      "keywords": [
+        "phone",
+        "android",
+        "adb",
+        "iphone",
+        "shortcuts"
+      ],
+      "homepage": "https://github.com/samigiman/phone-use-skills",
+      "source": {
+        "source": "github",
+        "repo": "samigiman/phone-use-skills"
+      }
     }
   ]
 }
