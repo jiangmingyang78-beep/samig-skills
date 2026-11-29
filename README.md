@@ -2,7 +2,7 @@
 
 A Claude Code plugin marketplace with 18 skills, each written while doing real client work: websites, admin panels, storefronts and short-form video for businesses in Azerbaijan.
 
-[Azərbaycanca](README.az.md)
+[Azərbaycanca](README.az.md) · [Русский](README.ru.md)
 
 ## Install
 

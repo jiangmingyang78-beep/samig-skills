@@ -2,7 +2,7 @@
 
 Claude Code üçün plugin bazarı: 18 skill. Hər biri real müştəri işi zamanı yazılıb: Azərbaycandakı bizneslər üçün saytlar, admin panellər, onlayn mağazalar və qısa videolar.
 
-[English](README.md)
+[English](README.md) · [Русский](README.ru.md)
 
 ## Quraşdırma
 
