@@ -60,6 +60,18 @@ Taken from producing 50+ animated science explainers for an Azerbaijani TikTok c
 | `elevenlabs-voiceover-handoff` | You need ElevenLabs voiceovers without wasting credits: see the price first, record one take, batch scripts and splice single sentences. |
 | `fact-checked-shorts-scripting` | You need topic ideas, hooks that are provocative but true, sourced scripts and fact-checks for comments. |
 
+`animated-shorts-pipeline` needs these installed locally:
+
+| Requirement | macOS | Linux |
+|---|---|---|
+| Python 3 + `numpy`, `Pillow`, `playwright` | `brew install python && pip3 install numpy Pillow playwright && playwright install chromium` | `sudo apt install python3 python3-pip && pip3 install --break-system-packages numpy Pillow playwright && playwright install --with-deps chromium` |
+| `ffmpeg` | `brew install ffmpeg` | `sudo apt install ffmpeg` |
+| Node.js | `brew install node` | `sudo apt install nodejs` |
+| Poppins | `brew install --cask font-poppins` | `mkdir -p ~/.local/share/fonts && for w in Bold Black; do curl -fsSL https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-$w.ttf -o ~/.local/share/fonts/Poppins-$w.ttf; done && fc-cache -f` |
+| Inter Display | `brew install --cask font-inter` | `sudo apt install fonts-inter` |
+
+The render scripts launch system Chrome; remove `channel='chrome'` to use the bundled Chromium instead.
+
 ### [design-workflow-skills](https://github.com/samigiman/design-workflow-skills)
 
 Six compact skills (25–50 lines each) for the steps after the first mockup. They are adapted from [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) (MIT).
