@@ -35,6 +35,12 @@ Stops the default "AI-generated" look before it ships, and removes it from code 
 | `deslop-ui` | You have existing HTML/CSS/React/Tailwind and want a scan for slop patterns, with a scanner script and fix recipes. |
 | `deslop-copy` | Interface or marketing text sounds machine-written ("unlock", "seamless", "next level"). Covers English, Azerbaijani and Russian. |
 
+**Anti-slop design, before and after.** The same fictional bike repair shop is shown twice. The revision replaces generic copy, competing buttons and decorative effects with a clear service description and one booking action.
+
+| Before: generic landing page | After: service-first layout |
+|---|---|
+| ![Centered gradient hero with the headline Elevate your ride and two competing buttons](docs/anti-slop-design-before.svg) | ![Bike repair hero with a clear heading, one booking button and a bicycle wheel illustration](docs/anti-slop-design-after.svg) |
+
 ### [ui-craft-skills](https://github.com/samigiman/ui-craft-skills)
 
 Six narrow UX/UI skills. Each one has a clear trigger, so it does not take over unrelated work.
